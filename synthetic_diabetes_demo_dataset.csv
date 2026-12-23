@@ -1,0 +1,1501 @@
+Age,Gender,BMI,Glucose,HbA1c,BloodPressure,Hypertension,HeartDisease,Smoking,PhysicalActivity,DiabetesType,ComplicationRisk,KidneyDisease,EyeDisease,Neuropathy,CardiovascularDisease,HypertensionRisk
+23,Male,32.3,81,4.9,77,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+66,Female,23.0,124,5.5,64,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+59,Female,22.3,136,6.7,103,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,Yes
+45,Female,29.5,99,4.5,81,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+45,Male,32.4,126,6.4,107,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,Yes
+72,Female,27.2,69,4.8,98,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+23,Male,19.9,174,6.7,72,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+61,Female,19.5,101,4.8,81,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+30,Male,19.2,196,9.1,84,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,No
+23,Male,17.3,124,4.9,102,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+51,Female,27.6,161,6.6,88,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+79,Female,33.2,123,4.9,84,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+64,Male,26.9,124,7.0,79,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+65,Female,16.0,105,5.8,81,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+63,Female,26.0,129,5.1,99,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+67,Male,26.1,136,6.2,82,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+50,Female,38.5,98,5.2,77,No,No,Yes,High,No Diabetes,Low,No,No,No,No,Yes
+26,Female,19.0,121,5.1,75,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+70,Female,24.9,104,5.7,75,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+46,Female,36.4,205,7.7,64,No,No,Yes,Low,Type 2,Moderate,No,No,Yes,Yes,Yes
+49,Male,29.5,122,5.7,72,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+41,Male,30.1,179,6.7,101,Yes,Yes,No,High,Type 2,High,Yes,No,No,No,Yes
+29,Female,27.6,118,5.8,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+76,Female,28.8,134,6.0,91,Yes,Yes,No,Moderate,Prediabetes,High,No,No,No,Yes,Yes
+67,Male,31.3,79,4.6,50,No,Yes,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+58,Female,22.5,109,4.7,89,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+43,Female,31.8,132,7.1,80,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+69,Female,19.4,181,6.0,76,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+52,Female,28.8,133,6.1,84,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+45,Male,28.0,173,6.4,76,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+46,Female,23.6,147,7.5,54,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+32,Female,26.9,182,6.1,94,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+23,Male,23.6,123,4.9,85,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+52,Female,21.1,209,6.7,78,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+73,Male,25.1,108,5.5,69,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+22,Female,20.9,98,4.0,63,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+72,Female,28.8,83,4.3,85,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+70,Female,20.7,207,5.7,103,Yes,No,No,Moderate,Prediabetes,High,Yes,No,No,Yes,Yes
+35,Male,30.9,154,6.4,85,Yes,No,No,Low,Type 1,Moderate,No,No,No,No,No
+57,Male,20.5,113,4.9,64,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+28,Female,23.9,169,5.4,85,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+65,Female,23.6,149,7.0,81,No,No,Yes,Low,Type 2,Moderate,No,No,No,No,No
+62,Female,34.3,194,6.1,93,Yes,No,Yes,Moderate,Type 2,High,No,No,No,Yes,Yes
+40,Male,28.8,71,5.0,90,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,No
+22,Female,25.8,116,4.8,50,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+79,Male,29.7,109,6.5,89,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+46,Male,16.0,65,4.8,69,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+74,Male,26.8,162,5.6,64,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+60,Female,38.0,116,4.6,80,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+67,Female,27.7,151,6.6,87,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+65,Female,27.4,208,7.2,61,No,No,Yes,Low,Type 2,Moderate,No,Yes,No,Yes,No
+30,Male,30.0,113,5.2,91,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+40,Male,31.9,110,6.3,92,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+47,Male,16.0,129,5.1,83,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+49,Female,17.7,160,6.4,71,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+20,Female,28.2,105,5.9,69,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+52,Male,23.1,103,5.7,95,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+27,Male,34.2,162,6.3,62,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+64,Male,25.3,138,5.6,96,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+61,Male,16.4,65,4.0,80,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+76,Female,20.0,82,4.0,81,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+64,Female,16.0,178,7.0,60,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+41,Female,25.7,139,5.8,80,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+78,Male,26.0,98,5.0,90,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,Yes,No
+43,Male,24.7,119,6.3,65,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+38,Female,32.9,125,4.6,88,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+75,Male,33.6,151,6.0,83,No,Yes,No,High,Type 2,Moderate,No,No,No,Yes,Yes
+41,Male,26.1,77,4.7,74,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+22,Male,16.0,96,4.4,93,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+47,Male,30.4,135,6.9,53,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,No,Yes
+68,Female,30.1,122,6.2,87,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+29,Female,28.7,145,6.3,103,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+47,Male,32.4,82,6.1,101,Yes,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+26,Male,20.6,137,4.6,87,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+61,Female,38.0,163,6.4,78,No,No,No,Moderate,Type 2,Moderate,No,No,Yes,No,Yes
+47,Female,21.7,142,6.2,74,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+38,Male,31.1,130,5.0,78,Yes,Yes,No,Moderate,Type 2,Moderate,No,No,No,No,No
+32,Male,17.7,122,5.8,89,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+53,Female,21.9,96,4.0,72,No,No,Yes,High,No Diabetes,Low,No,No,No,No,No
+60,Male,35.3,122,6.1,92,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+77,Female,25.6,169,7.4,110,Yes,No,Yes,Moderate,Type 2,High,Yes,Yes,No,Yes,Yes
+45,Female,31.6,121,5.7,81,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,Yes
+28,Male,28.3,94,4.0,65,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+70,Female,26.4,108,4.4,65,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,No
+57,Male,34.5,132,6.2,92,Yes,Yes,No,Moderate,Type 2,High,No,No,No,Yes,Yes
+62,Female,25.7,112,5.3,81,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+24,Male,17.2,142,4.0,93,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+37,Female,22.6,143,7.0,75,No,No,Yes,Moderate,Type 2,Low,No,No,No,No,No
+66,Male,30.0,156,6.4,93,Yes,Yes,No,High,Type 2,High,No,No,No,Yes,Yes
+70,Female,29.2,175,6.0,80,No,Yes,No,High,Prediabetes,High,No,No,No,Yes,No
+45,Male,18.4,160,7.2,72,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+68,Female,23.0,92,4.3,77,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+71,Female,23.8,93,4.3,66,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,No
+42,Female,25.0,122,5.8,108,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+74,Male,19.4,109,6.6,81,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+36,Female,23.5,85,6.0,90,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+33,Male,23.0,110,5.5,75,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+60,Male,31.2,108,5.6,68,No,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+58,Male,31.5,101,5.7,79,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+26,Male,26.2,114,4.3,96,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+70,Female,24.8,166,7.0,75,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+30,Male,27.8,132,5.1,71,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+68,Male,22.5,212,7.8,84,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,No
+18,Female,20.7,131,5.5,88,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+68,Female,21.8,115,5.8,103,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+67,Male,23.5,125,5.7,87,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+67,Female,20.6,134,4.0,90,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+59,Male,27.9,140,6.1,91,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+47,Female,31.0,198,7.7,67,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,Yes
+62,Female,18.3,95,5.3,69,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+35,Male,27.1,155,6.2,68,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+67,Female,25.8,132,7.0,65,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+53,Male,28.9,70,4.6,92,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+46,Male,26.9,152,6.5,86,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+49,Female,19.0,169,7.4,83,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+53,Female,20.1,95,5.2,50,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+20,Male,27.2,125,4.9,109,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+26,Male,32.7,65,4.0,70,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+33,Female,16.0,81,4.2,109,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+25,Male,28.9,162,7.0,63,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+45,Female,33.5,109,4.9,71,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,Yes
+60,Female,26.2,86,5.4,53,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+59,Male,30.0,133,5.9,87,No,No,Yes,Low,Type 2,Moderate,No,No,No,No,No
+47,Female,23.1,107,6.2,68,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+71,Male,26.3,109,5.0,68,Yes,Yes,No,High,No Diabetes,High,No,No,No,Yes,No
+53,Male,18.1,151,6.5,64,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+22,Male,16.0,84,5.1,92,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+66,Male,32.2,93,6.1,91,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+54,Female,21.6,130,4.3,106,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+57,Female,24.5,159,6.0,73,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+53,Male,19.4,168,7.2,85,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+52,Male,19.2,102,6.3,65,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+23,Female,26.0,158,6.5,78,No,No,No,Low,Type 2,Low,No,No,No,No,No
+53,Male,23.0,98,4.7,75,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+68,Female,29.1,189,7.6,88,No,No,Yes,Moderate,Type 2,Moderate,No,Yes,No,Yes,No
+37,Male,29.5,85,5.4,95,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+55,Female,28.8,171,6.3,95,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+19,Male,28.3,102,5.3,71,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+39,Female,35.7,195,8.1,95,Yes,No,No,High,Type 2,High,No,Yes,Yes,No,Yes
+45,Female,21.1,146,7.6,81,No,No,Yes,Moderate,Type 2,Low,No,No,No,No,No
+79,Male,26.7,89,5.4,78,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+31,Female,33.2,107,5.2,73,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+35,Female,34.0,152,6.1,75,No,Yes,No,Low,Type 2,Moderate,No,No,No,No,No
+43,Male,19.2,162,6.8,105,Yes,No,No,Moderate,Type 2,Moderate,Yes,No,No,No,Yes
+80,Female,25.3,123,5.4,86,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+71,Female,34.5,127,5.8,84,No,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+20,Female,29.8,152,5.3,79,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+32,Male,28.1,130,6.7,114,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+69,Male,25.8,80,4.0,99,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+21,Male,24.9,97,4.6,73,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+71,Female,28.6,133,5.8,78,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,Yes,No
+35,Female,25.6,168,8.1,79,No,No,Yes,Moderate,Type 2,Moderate,No,Yes,No,Yes,No
+75,Female,26.8,182,6.5,84,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+36,Male,27.4,152,5.6,73,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,Yes,No
+45,Female,23.3,135,5.4,88,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+59,Female,29.9,151,7.5,101,Yes,No,No,Moderate,Type 2,Moderate,Yes,No,No,Yes,Yes
+25,Male,43.0,102,4.0,65,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+53,Male,17.2,120,4.7,67,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+49,Male,28.8,96,7.1,76,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+67,Female,22.8,81,5.1,76,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+80,Male,30.2,137,5.0,108,Yes,No,No,Low,Type 2,Moderate,No,No,No,Yes,Yes
+59,Male,27.3,131,5.7,95,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+43,Female,31.2,149,6.2,94,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+43,Male,33.5,144,6.7,79,Yes,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+44,Male,28.1,133,7.2,78,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,No
+69,Female,33.2,144,6.3,63,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+38,Male,16.0,124,5.1,92,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+28,Male,35.7,139,6.5,88,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+39,Male,29.1,100,4.5,99,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+19,Male,32.9,138,5.0,79,No,No,No,High,Type 2,Low,No,No,No,No,No
+24,Male,20.3,148,4.7,80,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+23,Male,22.4,102,4.0,84,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+66,Female,27.8,127,4.9,94,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+63,Male,26.9,103,4.1,63,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+61,Male,28.6,107,5.4,92,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+47,Male,33.0,86,4.0,82,No,No,No,High,No Diabetes,Low,No,No,No,No,Yes
+63,Female,17.3,169,4.0,68,No,No,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,No
+28,Female,32.4,162,5.6,55,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+74,Male,27.0,144,5.6,80,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+49,Male,25.9,194,6.6,101,Yes,No,Yes,Moderate,Type 2,Moderate,Yes,No,No,Yes,Yes
+77,Male,18.9,118,6.6,104,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+27,Female,29.8,231,7.4,87,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+49,Female,16.0,117,6.1,108,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+61,Male,30.6,134,5.8,81,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+49,Female,18.8,111,5.2,94,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+46,Male,27.3,138,5.2,76,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,No,No
+28,Female,26.3,154,6.2,75,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+42,Female,33.4,121,4.9,73,No,No,No,High,Prediabetes,Low,No,No,No,No,Yes
+33,Male,26.0,187,7.1,55,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+36,Female,23.2,133,5.6,99,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+61,Male,24.2,134,5.0,74,No,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+57,Male,34.0,93,5.7,72,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+56,Male,29.9,140,6.3,67,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+40,Female,24.9,120,5.1,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+78,Female,25.7,104,5.2,105,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+23,Male,18.4,98,4.9,109,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+39,Female,29.1,219,7.0,60,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+25,Female,17.3,116,5.4,77,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+39,Female,31.1,74,4.0,69,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+78,Male,27.7,101,4.3,95,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+41,Female,40.1,123,4.2,86,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,Yes
+75,Female,20.9,144,5.7,74,No,Yes,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,No
+49,Male,26.4,144,6.5,83,No,No,No,High,Type 2,Low,No,No,No,No,No
+62,Female,36.9,149,5.6,76,No,Yes,No,Low,Type 2,Moderate,No,No,No,Yes,Yes
+46,Male,33.6,102,7.1,103,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+34,Male,23.2,137,6.6,89,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+66,Male,28.2,94,5.9,91,Yes,Yes,No,Low,Prediabetes,High,No,No,No,Yes,Yes
+79,Male,27.0,103,5.7,50,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+34,Female,28.6,93,6.3,81,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+67,Female,23.2,83,4.0,109,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+34,Female,26.5,162,4.4,99,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+63,Female,18.2,149,5.8,58,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+67,Male,27.7,159,6.8,78,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+46,Male,29.5,126,5.7,66,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+64,Male,25.7,152,6.4,104,Yes,No,Yes,Moderate,Prediabetes,Moderate,Yes,No,No,Yes,Yes
+35,Male,18.1,65,5.3,85,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+22,Male,32.4,155,6.6,72,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+24,Female,29.0,131,6.4,82,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+46,Female,23.0,147,5.3,50,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+74,Male,25.5,138,5.0,68,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+26,Female,18.7,90,6.1,82,Yes,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+46,Male,21.4,73,4.5,93,Yes,Yes,Yes,High,No Diabetes,Moderate,No,No,No,No,Yes
+62,Male,24.0,100,4.5,57,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+30,Male,33.8,145,5.5,77,No,No,No,High,Type 2,Low,No,No,No,No,No
+63,Male,23.5,149,5.6,95,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+37,Male,30.5,77,4.0,63,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+68,Male,24.0,91,4.0,85,No,No,Yes,High,No Diabetes,Moderate,No,No,No,No,No
+54,Male,28.4,100,4.0,83,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,No,No
+52,Female,26.2,112,5.1,104,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+29,Female,31.8,77,4.0,79,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,No
+47,Male,24.1,75,5.4,80,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+71,Male,18.4,96,5.2,93,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+19,Male,19.4,128,5.9,65,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+65,Male,24.1,84,4.1,79,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+49,Male,20.1,121,5.4,76,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+63,Male,29.3,162,6.7,80,Yes,No,No,Low,Type 2,High,No,No,No,Yes,No
+59,Male,24.4,79,5.1,93,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+45,Female,40.1,118,5.3,89,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,Yes
+37,Female,17.4,161,7.2,72,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+57,Female,28.1,110,5.3,84,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+26,Female,20.8,105,5.8,101,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,No,Yes
+54,Male,24.3,166,6.1,71,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+23,Female,27.8,114,4.0,84,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+58,Female,16.0,164,6.7,79,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+57,Female,28.3,140,6.5,81,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+23,Male,37.5,113,5.8,61,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+65,Male,24.5,142,6.3,100,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+44,Female,28.4,136,5.5,72,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+67,Male,32.6,161,5.7,95,Yes,No,Yes,Low,Type 2,High,No,No,No,Yes,Yes
+20,Male,26.1,106,5.6,74,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+29,Male,23.8,126,5.9,74,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+49,Male,16.0,123,5.1,98,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+29,Male,30.5,150,7.0,95,Yes,Yes,Yes,Moderate,Type 1,Moderate,No,No,No,No,Yes
+38,Female,26.4,89,4.1,85,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+59,Male,21.4,161,5.9,92,Yes,No,No,Low,Prediabetes,High,No,No,No,Yes,Yes
+27,Female,27.7,141,7.2,78,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+60,Female,23.8,79,5.3,82,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+24,Male,24.1,167,6.2,73,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+29,Male,30.3,203,7.5,94,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+55,Male,19.6,160,6.5,73,No,No,No,High,Type 2,Low,No,No,No,No,No
+67,Female,32.8,175,4.5,101,Yes,No,No,Moderate,Type 2,High,Yes,No,No,Yes,Yes
+28,Female,19.3,128,4.9,78,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+36,Female,23.4,67,4.2,82,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+76,Male,37.6,65,4.0,92,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+80,Male,33.2,134,6.0,82,No,Yes,No,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+54,Male,27.5,104,6.0,78,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+46,Male,21.8,93,4.6,82,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+39,Female,24.1,123,4.7,94,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+56,Female,27.4,147,6.3,73,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+55,Female,27.2,74,4.2,80,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+36,Female,26.5,109,5.1,82,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+19,Female,26.8,178,6.5,93,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+27,Female,25.8,87,6.5,81,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+78,Female,19.1,155,4.5,106,Yes,Yes,Yes,High,Prediabetes,High,Yes,No,No,Yes,Yes
+44,Male,24.2,108,4.9,80,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+48,Female,32.0,144,6.0,79,No,No,No,Moderate,Type 2,Low,No,No,No,No,Yes
+47,Female,19.5,163,5.8,80,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+67,Female,26.0,151,6.9,65,No,No,Yes,High,Type 2,Moderate,No,No,No,Yes,No
+22,Female,22.5,157,6.9,69,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+23,Male,27.6,85,4.7,75,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+35,Female,24.9,164,6.2,97,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+48,Female,35.1,95,4.8,82,No,No,No,Low,No Diabetes,Low,No,No,No,No,Yes
+60,Female,29.8,134,5.7,76,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+48,Male,19.8,134,5.7,98,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+45,Male,30.7,142,5.8,102,Yes,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+77,Female,22.7,137,6.0,98,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+28,Female,23.8,95,5.5,71,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+54,Female,28.7,78,4.0,76,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+52,Female,24.3,156,5.4,106,Yes,No,No,Moderate,Prediabetes,Moderate,Yes,No,No,No,Yes
+47,Male,31.9,132,4.3,85,No,No,No,Moderate,Type 2,Low,No,No,No,No,Yes
+68,Male,22.7,165,7.2,79,No,No,Yes,High,Type 2,Moderate,No,Yes,No,Yes,No
+34,Male,23.6,123,5.7,91,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+78,Female,23.4,76,4.9,95,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+38,Female,23.9,159,5.2,75,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+52,Female,33.0,112,6.7,85,No,No,No,Moderate,Type 2,Low,No,No,No,No,Yes
+50,Female,30.5,137,5.4,94,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+71,Male,36.4,102,5.2,67,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+45,Female,39.5,183,7.6,82,No,No,No,Low,Type 2,Moderate,No,No,Yes,No,Yes
+35,Female,21.3,94,4.1,68,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+19,Male,27.4,113,4.9,69,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+40,Female,20.5,129,5.8,75,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+70,Female,22.7,87,7.0,88,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+18,Female,23.5,137,6.1,78,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+74,Female,21.2,181,8.1,74,No,No,No,Moderate,Type 2,High,No,Yes,No,No,No
+52,Female,21.2,108,6.2,83,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+26,Female,26.2,139,6.2,67,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+37,Female,20.3,65,4.0,88,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+52,Female,31.6,124,6.4,97,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+37,Female,22.0,114,4.1,81,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+24,Male,42.5,96,6.2,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+59,Female,24.5,163,6.6,87,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+60,Male,27.4,114,4.0,56,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+25,Male,19.9,119,5.2,89,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+35,Female,36.4,112,5.8,122,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+33,Male,33.2,65,4.1,80,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+59,Female,28.6,85,5.3,80,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,Yes,No
+64,Female,19.6,159,5.7,92,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+63,Female,28.2,65,4.0,103,Yes,Yes,Yes,Moderate,No Diabetes,High,No,No,No,Yes,Yes
+77,Female,20.8,98,4.9,95,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+66,Female,35.0,111,5.3,54,No,Yes,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+38,Female,31.5,186,6.7,89,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+24,Male,27.5,152,7.2,115,Yes,No,Yes,Moderate,Type 2,Moderate,Yes,No,No,Yes,Yes
+56,Female,16.0,105,4.5,90,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,No
+75,Male,21.6,171,6.9,67,Yes,No,Yes,High,Type 2,High,No,No,No,Yes,No
+79,Male,30.8,99,5.1,86,No,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+32,Male,33.7,160,5.1,65,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+32,Female,33.1,77,4.0,98,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,Yes
+20,Male,18.2,163,6.4,70,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+26,Male,28.7,111,6.9,83,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+52,Male,32.6,89,5.2,71,No,No,No,High,No Diabetes,Low,No,No,No,No,Yes
+52,Female,17.9,117,4.0,75,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+41,Male,27.0,135,4.0,101,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+37,Male,28.5,108,5.8,83,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+70,Female,25.3,144,5.9,75,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+46,Female,16.8,105,6.0,67,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+68,Female,25.2,147,5.4,58,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+78,Male,25.2,140,6.2,66,No,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+37,Female,26.2,123,6.2,83,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+30,Female,23.9,110,4.9,95,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+78,Male,24.6,130,5.3,75,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+57,Female,26.8,144,6.0,102,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+36,Female,29.4,197,7.6,73,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+57,Male,25.3,158,6.3,79,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+50,Male,24.7,159,7.1,68,No,No,Yes,Low,Type 2,Low,No,No,No,Yes,No
+75,Male,27.5,233,7.6,95,Yes,No,Yes,Moderate,Type 2,High,No,Yes,No,Yes,Yes
+34,Male,16.4,143,4.9,109,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+80,Female,29.6,142,7.5,59,Yes,No,No,Moderate,Type 2,Moderate,No,Yes,No,Yes,No
+76,Male,27.0,150,5.6,77,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+29,Male,27.2,90,4.3,98,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+28,Female,32.3,109,5.2,63,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+51,Female,16.3,107,5.2,89,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+20,Female,16.1,148,5.8,98,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+36,Female,28.5,119,5.4,83,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+45,Female,27.0,130,5.7,89,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+79,Female,27.9,163,6.6,105,Yes,No,No,Moderate,Type 2,High,Yes,No,No,Yes,Yes
+80,Male,24.5,155,4.4,107,Yes,Yes,Yes,Moderate,Prediabetes,High,Yes,No,No,Yes,Yes
+27,Female,30.7,119,6.9,81,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+74,Male,32.1,102,4.9,75,Yes,Yes,No,Low,No Diabetes,High,No,No,No,Yes,Yes
+23,Male,29.7,165,6.9,70,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+65,Male,25.6,152,5.1,95,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+71,Male,16.0,69,4.0,64,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+74,Female,31.2,114,4.8,79,No,Yes,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+32,Male,33.7,131,6.9,83,No,No,No,High,Type 2,Low,No,No,No,No,No
+74,Female,30.5,152,5.7,75,No,Yes,No,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+25,Male,22.2,157,6.9,86,No,No,Yes,High,Type 2,Low,No,No,No,Yes,No
+50,Female,30.7,135,5.3,115,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,Yes
+47,Female,31.7,145,5.7,80,No,No,No,Moderate,Type 1,Low,No,No,No,No,Yes
+37,Male,35.6,127,5.4,76,No,No,No,High,Type 2,Low,No,No,No,No,No
+19,Female,22.2,101,6.1,95,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+66,Male,25.8,116,4.0,85,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+39,Female,31.1,126,4.5,101,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+59,Female,27.3,124,4.0,84,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+43,Male,20.9,65,4.0,79,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+41,Male,29.3,111,4.6,59,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+73,Female,30.2,127,4.3,61,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+23,Female,27.5,115,4.8,58,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+64,Female,28.2,116,4.0,87,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+65,Male,25.6,142,5.1,64,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+41,Male,35.1,87,5.7,98,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+34,Female,22.0,68,4.6,82,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+18,Female,23.8,113,5.5,79,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+77,Female,27.1,152,5.4,71,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+77,Female,31.8,184,5.7,90,Yes,No,No,Moderate,Type 2,High,No,No,No,Yes,Yes
+33,Male,18.8,152,5.3,72,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,Yes,No
+20,Male,19.8,74,4.4,69,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+25,Female,16.0,117,6.1,97,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+22,Male,27.2,134,6.5,87,No,No,No,Low,Type 2,Low,No,No,No,No,No
+70,Female,20.8,131,6.2,79,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+74,Female,24.9,144,5.4,90,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+27,Female,30.6,93,4.9,82,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+65,Female,23.5,127,5.4,87,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+29,Female,28.3,140,5.8,71,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+41,Male,25.4,154,7.9,109,Yes,No,No,High,Type 2,Moderate,Yes,No,No,No,Yes
+55,Male,30.7,97,4.0,74,No,No,No,Low,No Diabetes,Low,No,No,No,No,Yes
+63,Female,29.6,113,5.1,102,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+73,Male,23.2,65,5.2,80,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+20,Male,26.1,103,4.0,92,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+30,Male,32.7,107,4.7,92,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+35,Male,29.2,89,4.4,97,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+37,Female,19.3,131,5.5,71,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+80,Male,30.6,123,4.3,96,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+66,Male,21.0,65,4.7,106,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+38,Male,34.8,133,6.3,79,No,No,Yes,Moderate,Type 2,Low,No,No,No,No,No
+79,Female,32.6,93,5.3,82,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+49,Female,28.6,142,5.3,75,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+49,Female,27.9,80,4.6,77,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+45,Female,25.9,126,4.9,104,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+27,Female,30.7,115,5.1,69,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+76,Female,25.0,136,7.5,70,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+18,Male,28.3,129,5.7,103,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+28,Female,31.8,116,4.4,90,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+32,Male,23.9,71,4.5,110,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+35,Female,23.6,73,4.0,76,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+26,Male,20.4,105,4.2,84,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+19,Female,21.1,125,4.7,73,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+60,Male,16.9,104,4.8,84,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+79,Female,31.0,147,6.8,59,No,Yes,No,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+25,Female,36.9,115,5.8,91,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+36,Female,34.8,91,5.2,86,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+49,Male,18.1,115,4.5,81,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+76,Female,31.0,133,5.3,77,Yes,Yes,No,High,Type 2,High,No,No,No,Yes,Yes
+61,Male,34.8,136,6.0,70,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+66,Male,24.5,191,6.5,91,Yes,No,No,Moderate,Type 2,High,No,No,No,Yes,Yes
+54,Female,27.6,102,4.8,67,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+44,Female,16.0,122,5.9,89,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+30,Female,28.5,140,5.6,109,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+72,Female,21.2,124,5.7,101,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+68,Female,28.1,107,6.5,62,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+19,Female,18.4,71,4.2,75,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+63,Male,30.0,107,6.1,87,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+23,Female,32.6,87,5.2,81,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+64,Female,22.7,65,4.0,64,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+70,Male,20.7,97,4.1,87,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+26,Male,16.0,88,4.1,82,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+45,Female,25.5,145,5.3,107,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+25,Female,23.8,146,6.0,79,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+53,Female,18.5,93,5.4,97,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+76,Male,29.5,116,6.4,66,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+23,Male,24.5,65,4.5,69,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+43,Female,21.1,108,4.8,91,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+79,Female,23.9,139,4.2,96,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+36,Female,32.9,154,6.3,70,No,No,No,Low,Type 2,Low,No,No,No,No,No
+26,Male,30.3,100,5.0,82,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+48,Female,26.3,162,6.5,64,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,No
+50,Female,30.4,72,6.1,80,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,Yes
+59,Female,20.6,81,5.6,93,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+37,Female,27.2,150,6.8,76,No,No,No,High,Type 2,Low,No,No,No,No,No
+78,Male,27.8,183,6.1,79,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+50,Female,24.4,142,5.5,67,Yes,Yes,No,Low,Prediabetes,Moderate,No,No,No,No,No
+36,Female,29.4,124,5.5,74,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+78,Male,22.7,65,4.0,105,Yes,Yes,No,Moderate,No Diabetes,High,No,No,No,Yes,Yes
+76,Male,29.8,65,4.6,83,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,Yes,No
+49,Female,30.0,130,6.0,69,No,No,No,High,Type 2,Low,No,No,No,No,No
+19,Female,16.0,112,4.4,78,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+55,Male,33.5,86,5.7,61,No,No,No,Low,Prediabetes,Low,No,No,No,No,Yes
+52,Female,16.0,127,5.7,69,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+27,Male,23.6,129,4.3,100,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+57,Male,32.6,158,6.3,80,No,No,Yes,High,Type 2,Moderate,No,No,No,Yes,Yes
+70,Male,25.3,130,5.9,107,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+24,Female,18.9,168,7.3,81,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,No
+63,Male,21.0,125,5.3,82,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+26,Male,32.6,121,6.2,90,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+65,Female,16.4,162,6.5,50,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+44,Male,33.2,91,4.0,85,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,Yes
+18,Male,26.7,224,6.6,81,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+78,Male,20.4,138,6.8,101,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+28,Female,23.8,138,6.8,95,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,Yes
+55,Female,21.4,143,6.2,67,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+29,Male,31.8,191,8.2,98,Yes,No,Yes,Moderate,Type 2,High,No,Yes,No,Yes,Yes
+76,Female,31.0,153,7.0,79,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+64,Male,17.5,69,4.9,70,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+68,Male,24.8,174,5.9,85,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+45,Male,22.3,113,6.7,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+47,Female,34.1,129,6.1,102,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+57,Male,19.6,80,4.3,86,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+67,Female,35.8,143,5.4,85,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+71,Male,26.8,102,5.3,94,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+19,Female,20.6,129,4.3,96,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+59,Female,23.3,115,5.9,92,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+24,Male,22.6,192,6.3,100,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+36,Male,20.0,194,7.4,90,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,No
+70,Male,27.5,127,5.2,84,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+33,Female,20.2,127,5.4,98,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+68,Male,16.0,112,4.7,81,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+47,Male,24.9,164,6.3,82,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+32,Male,17.1,113,6.8,104,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+39,Male,22.9,110,6.4,103,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+51,Female,22.0,159,6.6,82,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+66,Female,22.2,106,5.1,76,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+56,Male,38.0,124,6.2,101,Yes,Yes,No,Moderate,Prediabetes,High,No,No,No,Yes,Yes
+76,Male,27.3,70,5.3,92,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+72,Female,28.3,150,5.5,86,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+65,Female,17.2,193,7.0,78,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+55,Male,23.4,150,4.7,86,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+36,Male,28.2,176,7.6,82,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+43,Female,21.4,95,6.6,73,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+25,Male,32.0,133,5.8,84,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+41,Male,20.4,92,4.0,85,No,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+76,Female,25.4,117,5.9,77,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+44,Female,23.8,152,5.5,94,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+25,Male,27.9,129,5.1,99,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+59,Female,23.5,76,5.0,95,Yes,Yes,No,High,No Diabetes,High,No,No,No,Yes,Yes
+78,Female,25.5,79,4.8,78,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+72,Female,25.7,77,4.1,92,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+35,Male,23.0,142,5.4,83,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+46,Female,29.7,197,7.3,66,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+51,Female,28.3,173,6.3,91,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+33,Female,26.5,65,4.0,84,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+34,Male,24.6,175,6.4,116,Yes,No,No,Moderate,Prediabetes,Moderate,Yes,No,No,No,Yes
+32,Male,31.4,158,6.6,101,Yes,Yes,No,Moderate,Type 2,Moderate,Yes,No,No,No,Yes
+80,Female,25.7,71,4.2,91,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+64,Female,25.3,114,4.2,85,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+70,Female,27.6,163,7.2,84,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+69,Male,36.3,144,4.0,69,No,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+78,Male,19.6,79,4.2,59,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+24,Female,31.2,146,5.5,71,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+73,Female,16.6,65,4.4,81,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+22,Male,28.2,117,5.8,55,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+47,Male,35.7,165,7.4,75,No,No,Yes,Low,Type 2,Moderate,No,No,Yes,Yes,Yes
+55,Female,29.7,126,5.0,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+40,Female,27.9,108,5.7,79,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+27,Male,23.9,156,6.4,73,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+30,Male,27.2,159,5.0,78,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+69,Male,25.6,171,8.1,104,Yes,No,No,Moderate,Type 2,High,Yes,Yes,No,Yes,Yes
+38,Female,22.7,156,5.1,91,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+37,Female,25.4,163,6.8,75,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+76,Male,28.1,151,6.5,81,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+27,Male,22.8,134,6.0,82,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+75,Male,22.6,128,5.2,72,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,No
+76,Female,19.5,117,6.1,72,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+55,Male,29.1,83,4.0,95,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+28,Female,30.0,92,4.8,77,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+27,Female,28.3,115,4.9,68,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+35,Male,32.3,133,5.2,81,No,No,No,Low,Type 2,Low,No,No,No,No,No
+54,Male,27.5,175,7.0,84,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+27,Male,29.2,124,6.4,56,No,Yes,No,High,Prediabetes,Moderate,No,No,No,No,No
+46,Male,28.7,160,6.1,81,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,Yes,No
+25,Female,26.5,163,7.0,93,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,Yes
+52,Male,24.1,117,5.4,88,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+19,Female,39.2,146,5.3,111,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+62,Female,24.5,116,5.2,98,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+21,Male,23.3,171,6.4,101,Yes,No,No,Moderate,Prediabetes,Moderate,Yes,No,No,No,Yes
+30,Male,29.4,147,5.5,118,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+29,Male,28.4,83,5.0,92,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+70,Female,19.3,131,5.9,84,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+21,Male,33.2,183,5.6,95,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+45,Female,26.5,119,4.1,75,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+55,Male,20.9,141,6.3,83,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+50,Male,33.5,144,5.3,74,No,No,No,High,Type 2,Low,No,No,No,No,Yes
+60,Male,30.4,89,5.0,87,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+68,Female,20.0,143,6.6,74,No,Yes,No,Low,Type 1,Moderate,No,No,No,Yes,No
+42,Female,36.8,76,4.0,73,No,No,No,Low,No Diabetes,Low,No,No,No,No,Yes
+70,Female,30.6,103,4.0,87,No,Yes,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+38,Male,26.9,163,7.8,80,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+80,Male,35.7,137,6.1,57,Yes,Yes,No,Moderate,Type 2,High,No,No,No,Yes,Yes
+49,Female,27.9,114,5.0,63,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+64,Male,26.8,141,5.2,67,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+73,Male,23.4,123,5.1,71,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+67,Female,30.2,125,4.6,87,No,Yes,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+71,Female,29.6,148,6.8,85,No,Yes,No,Low,Type 2,Moderate,No,No,No,Yes,No
+51,Male,27.1,100,4.4,96,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+20,Male,22.7,126,6.5,92,Yes,No,Yes,High,Type 1,Moderate,No,No,No,No,Yes
+49,Female,27.7,114,5.0,96,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+29,Male,26.6,70,4.0,90,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+74,Male,19.7,93,4.5,85,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+32,Male,18.9,180,4.7,96,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+32,Male,30.1,138,5.8,94,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+33,Male,16.0,79,4.4,87,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+58,Female,28.1,71,5.0,99,Yes,Yes,Yes,Low,No Diabetes,High,No,No,No,Yes,Yes
+53,Female,24.4,121,4.0,52,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+77,Female,34.2,180,7.7,78,No,Yes,No,High,Type 2,High,No,Yes,No,Yes,Yes
+44,Male,24.3,118,6.1,78,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+35,Female,30.6,171,7.6,97,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+21,Female,24.8,137,5.8,102,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+18,Male,27.6,141,6.7,63,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+41,Female,31.1,78,4.0,100,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,Yes
+76,Female,24.5,158,6.9,67,No,No,Yes,High,Type 2,Moderate,No,No,No,Yes,No
+50,Female,32.5,113,4.7,67,No,No,No,High,Prediabetes,Low,No,No,No,No,Yes
+74,Female,21.5,155,4.9,79,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+24,Female,28.6,97,4.1,78,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,No,No
+23,Male,32.1,131,5.7,62,No,No,No,Low,Type 2,Low,No,No,No,No,No
+70,Female,30.6,137,5.2,90,Yes,Yes,No,Low,Type 2,High,No,No,No,Yes,Yes
+24,Female,37.5,120,5.8,91,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+21,Male,22.8,139,4.4,96,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+43,Female,19.4,116,4.0,76,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+76,Male,21.5,102,6.2,81,No,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,No
+61,Male,30.6,181,7.5,82,No,Yes,No,Moderate,Type 2,High,No,Yes,No,Yes,Yes
+24,Male,29.7,162,5.6,104,Yes,No,No,Low,Prediabetes,Moderate,Yes,No,No,No,Yes
+70,Female,27.6,98,5.0,50,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+71,Female,20.8,145,6.8,70,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,Yes,No
+68,Male,31.2,99,5.3,82,No,Yes,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+74,Female,20.3,84,4.8,68,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+33,Male,33.4,161,7.3,79,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+79,Female,42.7,65,4.0,80,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+38,Female,29.0,157,6.3,73,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+68,Male,30.2,116,5.4,83,No,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+54,Male,24.3,118,5.2,90,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+67,Male,17.0,139,5.6,79,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+57,Male,23.7,145,6.1,76,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+58,Female,21.0,96,5.0,80,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+56,Male,19.0,150,5.3,82,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+67,Male,36.5,129,6.3,59,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+64,Female,28.5,81,4.0,88,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+26,Female,29.1,119,5.3,76,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+70,Male,25.3,173,6.4,98,Yes,No,No,Moderate,Prediabetes,High,No,No,No,Yes,Yes
+51,Female,26.0,184,7.2,90,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+38,Male,32.3,150,4.4,97,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+50,Female,26.8,83,5.4,69,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+78,Female,29.9,142,5.4,77,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+72,Female,25.9,155,7.2,66,No,Yes,No,High,Type 2,Moderate,No,Yes,No,Yes,No
+70,Female,25.1,150,5.8,73,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+47,Male,19.3,152,6.1,98,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+67,Male,16.1,138,7.4,101,Yes,No,No,Moderate,Type 2,Moderate,No,Yes,No,Yes,Yes
+42,Male,25.6,122,5.3,67,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+61,Male,27.3,104,6.1,76,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+58,Female,19.9,65,4.3,81,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+33,Male,26.8,137,6.2,90,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+34,Male,27.3,132,5.8,59,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+21,Male,16.0,145,6.7,61,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+26,Male,22.0,78,4.0,88,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+45,Male,29.2,148,5.3,57,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+48,Male,29.1,197,6.7,76,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+28,Male,20.7,128,5.7,84,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+44,Male,27.9,123,5.4,87,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+56,Male,32.6,136,6.4,80,No,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+32,Female,31.3,196,8.2,77,Yes,No,No,High,Type 2,High,No,Yes,No,No,No
+39,Female,26.5,89,4.0,93,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+41,Male,24.4,132,5.1,86,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+49,Female,23.5,97,4.0,74,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+41,Female,29.6,106,6.8,82,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+64,Male,28.1,123,5.8,87,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+38,Male,30.5,172,7.0,104,Yes,No,Yes,Low,Type 1,Moderate,Yes,No,No,Yes,Yes
+45,Male,27.7,188,5.9,92,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+41,Female,31.5,141,5.9,98,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+29,Female,27.5,112,5.7,74,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+61,Male,31.3,212,7.3,75,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,Yes
+32,Male,31.8,110,6.1,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+36,Female,22.6,105,7.0,80,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+67,Male,17.1,65,4.0,69,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+77,Female,35.5,174,5.8,98,Yes,No,No,Low,Type 2,High,No,No,Yes,Yes,Yes
+60,Male,28.4,159,5.6,93,Yes,Yes,No,Moderate,Prediabetes,High,No,No,No,Yes,Yes
+75,Male,17.6,210,8.8,78,No,No,No,Low,Type 2,High,Yes,Yes,Yes,No,No
+71,Male,23.1,76,5.3,90,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,No
+48,Male,31.2,176,6.6,85,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+66,Female,25.5,127,5.7,91,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+38,Female,24.2,153,5.5,65,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,Yes,No
+47,Female,34.7,67,5.0,80,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,Yes
+51,Male,21.2,176,6.4,81,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,No
+78,Male,22.6,153,6.0,90,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+71,Male,28.2,124,6.0,74,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+48,Female,29.1,148,5.9,50,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+59,Female,29.7,98,4.8,68,No,Yes,Yes,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+30,Male,32.0,105,5.1,81,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+68,Male,28.1,109,5.9,83,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+52,Male,29.7,65,5.6,104,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+51,Female,25.6,155,6.7,90,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+66,Female,27.3,167,7.2,83,No,No,Yes,Moderate,Type 2,Moderate,No,Yes,No,Yes,No
+57,Male,27.6,100,4.9,82,No,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,No
+22,Male,28.2,137,5.3,96,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+36,Female,31.2,116,5.9,74,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+29,Male,30.1,136,6.0,80,No,No,No,Low,Type 2,Low,No,No,No,No,No
+64,Female,27.2,103,4.0,68,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+20,Female,22.5,94,4.6,100,Yes,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+30,Male,27.4,162,6.3,87,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+55,Male,26.8,123,5.1,73,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+61,Male,28.1,196,8.3,81,No,No,No,Low,Type 2,High,No,Yes,No,No,No
+49,Female,39.1,127,6.0,89,Yes,No,Yes,High,Type 2,Moderate,No,No,No,No,Yes
+72,Male,24.1,93,6.0,79,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+75,Male,29.3,168,6.7,75,No,No,Yes,High,Type 2,Moderate,No,No,No,Yes,No
+26,Male,32.9,147,6.1,73,No,No,No,Low,Type 2,Low,No,No,No,No,No
+78,Female,27.5,150,5.4,86,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+56,Male,39.9,167,6.5,77,No,Yes,No,Moderate,Type 2,High,No,No,Yes,Yes,Yes
+58,Male,24.9,102,5.1,76,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+23,Male,28.8,121,4.4,65,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+57,Female,22.6,119,5.0,83,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+63,Male,25.1,80,4.3,80,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+54,Female,28.4,116,5.7,78,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+23,Female,31.7,172,7.0,85,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+50,Male,28.8,133,5.3,92,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+76,Female,33.9,78,4.9,91,Yes,Yes,No,Moderate,No Diabetes,High,No,No,No,Yes,Yes
+63,Male,26.5,71,4.2,89,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+26,Female,25.2,183,4.6,79,No,Yes,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,No
+78,Male,41.9,122,5.1,75,No,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+78,Male,29.2,102,5.9,68,No,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,No
+28,Male,23.0,115,4.0,74,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+68,Female,23.2,73,4.5,82,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+43,Female,21.8,175,8.0,72,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+55,Female,32.2,111,4.7,83,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,Yes
+46,Female,25.0,173,6.6,69,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+67,Male,27.7,127,4.6,60,No,Yes,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,No
+80,Female,26.7,175,8.0,93,Yes,No,No,Moderate,Type 2,High,No,Yes,No,Yes,Yes
+68,Female,31.0,134,5.7,76,Yes,No,No,High,Type 2,Moderate,No,No,No,Yes,Yes
+76,Female,22.3,155,6.3,71,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+77,Female,21.1,150,7.2,68,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+23,Male,28.2,147,6.6,87,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+33,Male,30.3,137,5.1,100,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+63,Female,28.8,117,4.9,77,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+55,Male,22.5,192,7.5,79,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+21,Male,30.7,93,4.4,96,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,Yes
+23,Female,22.9,125,4.0,58,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+50,Female,24.1,126,5.6,108,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+56,Female,21.8,139,4.7,114,Yes,Yes,No,High,Prediabetes,High,No,No,No,Yes,Yes
+28,Female,34.2,110,6.5,50,Yes,No,Yes,High,Type 1,Moderate,No,No,No,No,No
+28,Female,30.5,136,6.0,81,Yes,No,No,High,Type 2,Moderate,No,No,No,No,No
+26,Female,30.3,119,4.7,73,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,No,No
+53,Male,33.9,70,4.0,79,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,Yes
+18,Female,42.5,125,4.1,77,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+54,Male,17.6,86,4.0,93,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+47,Female,22.9,65,5.1,81,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+47,Female,23.6,130,7.5,70,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+60,Male,22.3,142,6.5,80,No,No,Yes,Low,Type 2,Moderate,No,No,No,No,No
+50,Male,21.1,143,5.9,89,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+63,Male,25.4,145,5.7,67,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+66,Female,20.3,65,4.0,61,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+75,Female,28.8,77,6.2,108,Yes,Yes,No,Low,Prediabetes,High,No,No,No,Yes,Yes
+68,Female,27.3,194,7.0,74,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+50,Female,29.6,88,6.4,80,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+49,Male,29.8,146,7.2,77,No,No,Yes,Moderate,Type 1,Low,No,No,No,No,No
+32,Female,30.3,101,4.0,89,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+55,Female,24.9,128,5.1,105,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+26,Male,38.7,103,4.6,90,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+76,Female,28.3,145,6.0,62,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+71,Female,16.8,130,5.6,64,No,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+25,Female,21.5,109,7.6,77,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+67,Female,17.4,88,4.0,79,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+25,Male,27.1,134,6.0,60,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+63,Male,26.3,83,5.1,93,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+23,Male,24.4,140,5.9,68,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+48,Female,38.1,217,7.7,101,Yes,No,No,Low,Type 1,Moderate,Yes,No,Yes,No,Yes
+59,Male,30.0,172,5.8,106,Yes,No,No,Moderate,Type 2,High,Yes,No,No,Yes,Yes
+63,Male,31.0,150,6.2,79,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+44,Female,21.9,122,5.9,88,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+76,Male,21.5,65,4.5,66,No,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+66,Female,27.2,79,5.0,90,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+31,Male,28.0,170,7.7,76,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+60,Male,16.8,97,5.7,68,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+64,Female,26.0,101,5.1,78,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+39,Female,27.1,119,4.5,76,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+64,Female,25.8,88,4.3,78,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+74,Male,22.5,82,4.4,94,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+69,Female,24.0,123,5.7,72,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+66,Male,26.0,94,4.5,105,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+57,Female,27.5,99,4.3,65,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+35,Female,30.3,98,4.0,103,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+68,Male,32.9,143,4.7,69,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+40,Male,25.4,117,5.2,82,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+51,Male,24.5,119,4.3,76,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+37,Female,29.4,146,5.2,78,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+37,Female,30.4,120,5.2,92,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+27,Female,24.6,115,4.3,101,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+78,Male,31.3,141,6.2,97,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+27,Male,32.4,148,6.7,77,No,No,No,Low,Type 2,Low,No,No,No,No,No
+23,Female,34.1,120,5.0,84,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+76,Male,36.8,128,5.3,72,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+52,Female,22.2,98,5.4,69,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+45,Male,27.1,95,4.3,67,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+64,Male,27.1,152,5.6,76,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+42,Male,26.5,141,6.9,85,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+26,Female,23.4,141,6.6,57,No,No,Yes,High,Type 2,Low,No,No,No,No,No
+63,Male,18.8,135,6.3,81,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+29,Female,27.5,127,6.4,102,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+52,Male,22.8,149,4.5,97,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+77,Female,27.5,158,7.4,74,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+76,Male,22.6,157,6.6,64,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+40,Female,21.0,121,6.3,88,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+67,Female,28.3,174,7.0,52,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+56,Male,27.8,133,5.8,96,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+48,Male,30.2,147,5.8,79,No,No,No,Moderate,Type 2,Low,No,No,No,No,Yes
+26,Female,39.0,135,6.1,106,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,No,Yes
+41,Male,28.5,134,5.5,60,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+59,Female,29.7,99,5.7,94,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+80,Female,21.1,150,4.9,81,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+18,Female,19.9,225,7.4,78,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+63,Female,35.7,112,6.9,64,Yes,No,No,Low,Type 2,Moderate,No,No,No,Yes,Yes
+71,Female,21.9,127,5.1,90,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+77,Female,21.3,109,5.0,91,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+44,Female,26.8,108,4.5,105,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+25,Female,26.5,179,7.0,95,Yes,No,Yes,High,Type 2,Moderate,No,No,No,Yes,Yes
+35,Female,22.0,101,4.5,74,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+71,Male,25.3,108,5.1,69,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+73,Male,33.8,69,5.0,64,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+58,Female,22.6,98,4.4,101,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+25,Female,19.3,65,4.9,72,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+25,Male,32.2,147,6.7,101,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+48,Male,29.7,223,8.6,89,Yes,No,No,Low,Type 2,High,Yes,Yes,Yes,No,No
+55,Male,23.6,112,5.4,86,Yes,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+20,Male,18.3,67,6.9,78,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+61,Male,22.9,156,7.1,91,Yes,No,No,High,Type 2,Moderate,No,Yes,No,Yes,Yes
+52,Male,26.7,100,5.3,82,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+18,Female,33.4,170,5.9,77,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+24,Female,21.3,115,5.3,91,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+46,Female,26.5,103,6.2,80,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+63,Female,30.7,119,6.8,72,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+70,Male,16.0,152,7.4,90,Yes,No,No,Moderate,Type 2,Moderate,No,Yes,No,Yes,No
+45,Male,32.7,117,6.0,81,No,No,No,Low,Prediabetes,Low,No,No,No,No,Yes
+36,Male,20.5,108,4.2,88,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+79,Female,28.8,118,5.8,76,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+46,Female,28.4,80,4.0,66,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,No,No
+37,Female,33.0,139,4.7,105,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+45,Male,30.0,65,4.4,102,Yes,Yes,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+18,Female,16.0,109,5.6,93,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+37,Female,22.7,152,6.9,77,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+50,Male,27.8,136,6.2,78,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+75,Male,25.9,146,6.5,100,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+64,Male,29.6,123,4.7,77,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+67,Female,31.3,166,6.4,74,Yes,No,Yes,High,Type 2,High,No,No,No,Yes,Yes
+52,Female,30.3,157,5.1,106,Yes,No,No,Low,Type 2,Moderate,Yes,No,No,No,Yes
+24,Female,25.8,141,4.3,81,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+42,Female,16.8,157,6.9,105,Yes,No,No,Moderate,Type 2,Moderate,Yes,No,No,No,Yes
+80,Male,24.5,151,5.6,64,Yes,Yes,No,Low,Prediabetes,High,No,No,No,Yes,No
+20,Female,29.3,110,5.9,89,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+73,Female,21.0,78,5.4,109,Yes,Yes,No,Low,No Diabetes,High,No,No,No,Yes,Yes
+61,Male,30.5,140,5.4,82,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+35,Female,32.0,144,6.5,79,No,Yes,No,Moderate,Type 2,Moderate,No,No,No,No,No
+67,Female,27.7,163,5.9,67,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+70,Female,16.0,92,4.0,96,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+20,Female,20.0,93,5.0,72,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+24,Female,37.4,141,5.6,81,No,No,No,Low,Type 1,Low,No,No,No,No,No
+59,Male,24.0,123,5.2,66,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+80,Male,16.1,65,5.8,102,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+19,Female,33.8,138,4.6,97,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+59,Female,27.1,65,4.6,82,No,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,No
+26,Female,33.1,92,4.0,67,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+58,Male,28.5,172,7.3,102,Yes,No,No,High,Type 2,High,Yes,No,No,Yes,Yes
+57,Male,29.5,189,7.2,77,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+23,Male,29.0,82,4.9,68,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+60,Female,30.8,113,4.6,59,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+74,Female,39.5,126,5.0,74,Yes,Yes,No,Low,Type 2,High,No,No,No,Yes,Yes
+72,Female,32.3,187,7.7,63,No,Yes,Yes,Moderate,Type 2,High,No,Yes,No,Yes,Yes
+19,Female,18.3,108,6.6,74,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+33,Female,29.5,108,5.6,92,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+33,Male,33.3,179,6.1,77,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+46,Female,33.6,112,5.6,87,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,Yes
+27,Male,24.7,150,8.1,73,No,No,No,Moderate,Type 1,Moderate,No,No,No,No,No
+71,Male,33.4,73,4.5,83,Yes,Yes,Yes,Moderate,No Diabetes,High,No,No,No,Yes,Yes
+66,Male,32.1,119,6.6,107,Yes,Yes,Yes,Moderate,Type 2,High,No,No,No,Yes,Yes
+68,Female,41.1,67,4.0,77,No,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+30,Male,22.9,88,4.7,87,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+18,Female,24.2,154,6.7,62,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+75,Female,25.3,123,5.9,102,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+36,Female,24.3,114,4.7,76,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+59,Female,22.1,99,4.4,96,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+75,Male,16.0,117,6.2,80,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+20,Male,24.6,136,6.8,90,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,No,No
+18,Male,29.0,159,7.5,91,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+18,Female,24.3,65,5.7,76,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+27,Female,37.6,96,5.0,96,Yes,Yes,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+21,Male,27.1,131,5.5,72,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+69,Female,34.1,122,6.6,92,Yes,No,No,Low,Type 2,Moderate,No,No,No,Yes,Yes
+56,Male,28.4,139,6.5,77,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+79,Male,31.5,134,5.0,87,Yes,Yes,No,High,Type 2,High,No,No,No,Yes,Yes
+68,Male,28.5,114,4.5,76,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,Yes,No
+78,Male,34.5,107,5.6,83,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+33,Female,27.3,116,5.2,68,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+36,Female,29.7,165,6.4,85,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+71,Female,29.0,99,5.9,83,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+33,Female,25.4,123,6.1,75,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+21,Female,29.2,131,6.8,81,No,No,No,High,Type 2,Low,No,No,No,No,No
+60,Male,39.3,180,5.3,84,No,Yes,No,Moderate,Type 2,High,No,No,Yes,Yes,Yes
+68,Female,25.5,114,5.5,74,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+78,Male,29.3,159,6.9,80,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+76,Male,33.9,168,5.3,69,No,Yes,No,Low,Type 2,High,No,No,No,Yes,Yes
+25,Male,33.3,123,5.0,112,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+66,Female,27.1,118,4.7,96,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+71,Male,16.0,113,5.3,86,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+61,Female,29.8,116,6.7,97,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+69,Female,16.0,155,7.9,56,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+70,Female,35.1,133,5.1,50,No,Yes,No,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+46,Female,27.9,133,6.2,77,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+20,Female,32.5,86,5.2,64,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+46,Female,22.0,91,5.1,79,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+30,Male,18.5,200,7.6,85,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+25,Female,28.4,119,5.7,94,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+25,Female,26.8,98,6.3,67,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+61,Male,24.3,175,7.6,87,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,No
+49,Male,27.5,135,5.0,82,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,No,No
+52,Male,42.2,145,6.7,87,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+64,Female,31.6,120,6.2,75,No,Yes,Yes,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+52,Male,32.8,114,5.6,100,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,No,Yes
+57,Male,31.6,119,6.3,81,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+23,Female,35.1,77,4.7,105,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+71,Female,26.0,122,5.7,72,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+46,Male,16.0,135,5.9,92,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+27,Female,26.0,190,5.4,81,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+69,Female,31.5,128,5.6,78,No,No,Yes,Low,Type 2,Moderate,No,No,No,No,Yes
+64,Male,21.7,65,4.0,90,Yes,Yes,No,Low,No Diabetes,High,No,No,No,Yes,No
+21,Male,26.0,122,4.6,78,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+30,Male,23.2,221,8.9,50,No,No,Yes,Low,Type 2,Moderate,No,Yes,No,Yes,No
+18,Male,35.3,155,6.6,50,No,No,Yes,High,Type 2,Low,No,No,Yes,Yes,No
+35,Male,31.1,97,4.9,99,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+24,Female,30.6,146,5.6,98,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+62,Female,30.4,99,5.2,107,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+50,Male,26.8,78,5.3,82,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,No,No
+79,Female,28.1,113,4.6,65,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+65,Female,20.5,128,5.6,77,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+56,Male,16.0,65,4.9,82,Yes,Yes,No,High,No Diabetes,High,No,No,No,Yes,No
+50,Male,27.8,85,4.0,69,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+21,Female,28.8,125,5.5,103,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+22,Female,33.7,111,4.9,111,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+56,Male,35.6,139,5.8,88,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+18,Female,35.6,82,4.2,82,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+20,Male,21.5,150,6.2,65,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+31,Male,25.1,84,6.2,102,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+73,Male,29.6,182,6.6,83,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+46,Female,40.9,65,4.5,78,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,Yes
+62,Male,35.1,87,6.3,88,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+43,Female,33.2,140,5.5,74,No,No,Yes,Moderate,Type 1,Low,No,No,No,No,Yes
+28,Male,24.9,183,8.3,84,No,No,No,High,Type 2,Moderate,No,Yes,No,No,No
+41,Female,22.1,136,5.8,63,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+23,Female,31.3,145,7.4,96,Yes,No,No,Moderate,Type 1,Moderate,No,No,No,No,Yes
+66,Male,20.9,126,6.2,81,No,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,No
+29,Female,25.7,89,5.0,97,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+41,Male,26.4,108,5.1,79,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+79,Male,35.8,83,4.1,80,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+55,Female,25.0,80,4.6,66,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+46,Female,16.0,139,6.6,92,Yes,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+52,Male,29.8,86,4.7,71,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+67,Female,23.2,136,5.6,76,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+34,Female,27.2,79,4.4,82,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+58,Female,26.5,135,6.6,84,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,No
+72,Female,25.5,108,6.2,60,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+54,Male,31.3,174,6.1,79,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+46,Female,18.6,136,5.3,92,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+27,Male,24.2,168,6.8,77,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+33,Female,30.8,99,6.2,79,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+77,Male,23.6,127,6.5,84,No,No,Yes,Low,Type 2,Moderate,No,No,No,No,No
+52,Female,18.2,91,4.0,80,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+36,Female,30.7,111,5.1,69,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+44,Male,33.2,116,4.6,82,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,Yes
+54,Female,26.8,100,4.8,95,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+51,Female,16.2,82,5.9,68,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+62,Male,30.9,76,4.0,77,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+34,Female,17.9,65,4.0,64,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+58,Female,28.7,88,4.1,94,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+45,Female,22.1,147,6.3,81,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+77,Male,20.6,69,4.8,71,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+27,Male,24.6,77,4.9,83,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+27,Male,26.0,188,7.9,66,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+47,Male,23.5,103,4.0,69,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+50,Female,30.2,136,6.8,63,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+61,Female,24.5,147,5.8,68,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+43,Female,32.4,148,6.7,100,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,No,Yes
+75,Female,28.5,72,4.0,72,No,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+47,Female,23.2,117,5.4,88,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+26,Male,22.2,68,4.5,71,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+25,Male,17.9,211,8.4,92,Yes,No,No,High,Type 1,High,No,Yes,No,No,Yes
+79,Male,28.6,69,4.0,69,No,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+26,Male,25.0,88,4.8,83,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+77,Male,16.0,89,4.0,83,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,No
+35,Female,24.1,73,4.8,112,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+23,Male,22.0,172,7.2,90,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+37,Male,35.7,210,8.5,74,No,No,Yes,Low,Type 2,Moderate,No,Yes,Yes,Yes,No
+56,Female,17.6,108,4.8,91,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+44,Female,19.1,79,5.3,110,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+67,Male,33.1,65,5.3,61,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+56,Female,34.5,116,4.1,71,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+43,Male,22.9,114,5.8,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+57,Male,23.5,102,5.8,77,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+79,Female,30.4,133,5.5,78,No,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+43,Female,16.0,139,4.9,65,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+27,Female,16.8,136,6.6,100,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+43,Female,25.5,114,4.4,64,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+70,Female,35.5,86,4.6,79,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+31,Male,24.6,148,6.1,96,Yes,Yes,Yes,High,Prediabetes,Moderate,No,No,No,No,Yes
+77,Female,27.6,125,6.2,82,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,No
+55,Female,33.2,156,5.8,69,No,No,Yes,Low,Type 2,Low,No,No,No,Yes,Yes
+55,Female,38.6,153,5.7,64,No,No,Yes,Low,Type 2,Low,No,No,Yes,Yes,Yes
+37,Male,23.8,75,4.5,79,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,No
+75,Female,26.9,75,5.3,72,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,Yes,No
+20,Female,37.0,99,6.8,85,No,No,No,Low,Type 2,Low,No,No,No,No,No
+36,Male,18.6,88,4.0,64,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+44,Female,32.7,151,6.4,93,Yes,No,No,Moderate,Type 1,Moderate,No,No,No,No,Yes
+48,Female,21.4,137,5.0,84,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+47,Female,27.6,163,7.2,84,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+27,Female,25.7,139,5.1,101,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+32,Female,21.7,132,5.2,76,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+24,Male,21.6,167,6.0,73,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+54,Female,28.5,141,5.9,75,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+40,Female,32.5,127,5.9,79,No,No,No,High,Type 2,Low,No,No,No,No,No
+53,Female,26.3,177,7.1,81,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+55,Male,27.4,129,5.7,71,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+62,Male,30.1,114,4.3,56,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+52,Female,21.7,96,5.5,75,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+58,Female,31.1,150,6.1,87,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,Yes
+54,Female,31.5,168,7.5,84,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+59,Female,41.3,123,5.0,98,Yes,Yes,No,Low,Prediabetes,High,No,No,No,Yes,Yes
+56,Female,24.9,171,5.3,107,Yes,No,No,High,Prediabetes,High,Yes,No,No,Yes,Yes
+37,Female,24.5,65,4.2,92,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+33,Male,31.2,123,6.6,100,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,No,Yes
+67,Female,31.5,124,5.7,92,Yes,Yes,No,Moderate,Prediabetes,High,No,No,No,Yes,Yes
+39,Female,24.1,100,4.9,104,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+52,Female,24.8,208,6.7,106,Yes,No,Yes,Moderate,Type 2,Moderate,Yes,No,No,Yes,Yes
+30,Male,30.0,123,6.9,94,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+45,Male,22.4,111,4.4,91,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+51,Female,24.7,126,5.0,79,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+57,Female,27.5,65,4.7,81,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+51,Male,32.5,98,4.0,78,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+40,Male,23.7,159,7.4,90,Yes,No,No,Moderate,Type 1,Moderate,No,No,No,No,No
+78,Female,16.9,103,5.6,73,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+50,Male,16.5,96,5.7,80,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+68,Male,20.1,171,7.0,51,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+64,Female,19.8,172,6.5,104,Yes,No,Yes,High,Type 2,High,Yes,No,No,Yes,Yes
+53,Male,26.1,143,5.1,79,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+73,Female,20.5,109,5.1,88,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+26,Female,23.1,117,4.6,101,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+76,Female,22.7,97,5.3,86,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+71,Female,24.6,90,5.4,101,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+49,Male,34.3,88,5.9,66,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+64,Female,30.6,103,5.4,113,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+50,Female,27.1,89,5.5,96,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+34,Female,24.5,70,4.1,85,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+68,Male,24.6,133,5.4,101,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+33,Male,28.8,133,6.1,67,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+37,Male,30.2,185,6.6,78,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+50,Female,22.0,102,5.3,101,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+70,Male,27.2,135,5.0,58,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+42,Male,16.0,136,5.1,89,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+49,Male,28.2,116,5.9,89,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+20,Female,31.2,151,6.9,108,Yes,No,No,Low,Type 2,Moderate,Yes,No,No,No,Yes
+25,Male,25.5,152,5.4,61,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+21,Female,37.0,136,6.4,103,Yes,No,Yes,Low,Type 2,Moderate,No,No,No,No,Yes
+22,Female,22.2,116,5.0,75,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+72,Female,28.2,112,5.3,76,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+71,Female,26.8,77,5.6,66,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+69,Female,26.4,97,5.6,68,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+21,Female,26.4,103,5.7,87,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+22,Female,27.6,86,6.2,68,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+35,Male,31.7,140,5.3,92,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+53,Female,34.6,167,5.7,73,Yes,Yes,Yes,High,Type 2,High,No,No,No,Yes,Yes
+39,Male,27.0,93,4.3,66,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+48,Male,31.5,135,5.6,75,No,No,No,Moderate,Type 2,Low,No,No,No,No,Yes
+28,Male,23.1,89,4.0,86,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+64,Male,31.2,114,5.2,78,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+37,Female,22.8,101,4.6,82,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+22,Male,33.0,146,6.7,91,Yes,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+64,Male,39.2,101,5.3,96,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+74,Female,26.3,160,5.9,78,No,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,No
+18,Female,16.0,116,5.8,68,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+45,Male,24.0,102,5.6,83,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+70,Female,33.8,81,4.0,88,Yes,Yes,No,High,No Diabetes,High,No,No,No,Yes,Yes
+62,Female,30.0,134,5.4,63,No,No,Yes,Low,Type 2,Moderate,No,No,No,No,No
+71,Male,28.4,156,4.5,70,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+44,Male,32.5,135,4.9,73,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,Yes
+41,Female,29.7,203,6.7,79,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+62,Male,33.7,175,6.7,72,No,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+27,Female,32.1,114,4.6,91,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+33,Male,35.4,114,4.9,61,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+55,Male,29.0,141,5.0,61,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+60,Female,32.0,96,5.1,78,No,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+25,Female,25.3,166,6.8,80,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+50,Male,23.7,138,6.2,63,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+40,Female,36.4,134,5.8,74,No,No,No,High,Type 2,Low,No,No,No,No,No
+49,Female,28.2,149,4.9,77,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+78,Female,31.4,185,6.4,77,Yes,No,No,Moderate,Type 2,High,No,No,No,Yes,Yes
+22,Male,27.7,131,5.4,84,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+80,Female,23.8,121,5.2,73,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+46,Male,27.1,178,6.8,101,Yes,No,No,Moderate,Type 2,Moderate,Yes,No,No,No,Yes
+66,Male,34.9,159,7.5,88,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,Yes
+44,Female,30.1,114,6.0,72,No,No,No,Low,Prediabetes,Low,No,No,No,No,Yes
+37,Male,17.6,125,4.8,83,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+66,Male,25.8,132,6.3,84,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,No
+61,Female,36.8,138,6.4,98,Yes,Yes,No,Low,Type 2,High,No,No,No,Yes,Yes
+27,Male,25.8,78,4.0,74,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+62,Female,17.1,71,5.1,92,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+65,Female,37.4,94,4.8,83,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+42,Female,30.8,91,4.0,101,Yes,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+76,Male,26.6,102,5.4,99,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+58,Male,25.0,147,6.2,85,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+39,Female,33.0,119,5.3,79,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+18,Male,24.0,132,5.7,89,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,No
+60,Male,33.3,82,4.0,80,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+31,Male,30.0,109,5.7,104,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+65,Male,28.3,146,6.0,83,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,Yes,No
+51,Female,27.8,146,6.2,77,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+47,Male,26.0,100,5.3,76,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+28,Female,32.8,131,4.8,66,No,No,No,Low,Type 2,Low,No,No,No,No,No
+62,Female,22.2,202,6.6,89,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+28,Female,18.1,124,4.0,71,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+44,Male,30.4,101,5.5,96,Yes,Yes,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+70,Male,30.5,119,4.5,65,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+75,Female,29.6,128,5.8,84,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+80,Female,29.2,120,5.8,97,Yes,Yes,No,Low,Prediabetes,High,No,No,No,Yes,Yes
+78,Female,25.2,124,6.0,54,Yes,No,Yes,High,Prediabetes,Moderate,No,No,No,Yes,No
+53,Male,31.3,74,4.0,108,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+30,Female,26.7,91,4.8,76,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+70,Male,24.3,120,6.8,84,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+68,Female,25.3,119,6.8,89,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+80,Female,38.1,105,5.9,91,Yes,Yes,No,Moderate,Prediabetes,High,No,No,No,Yes,Yes
+59,Male,17.5,119,5.7,86,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+26,Female,29.7,127,4.8,95,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+49,Female,17.8,156,6.8,89,No,No,Yes,Moderate,Type 2,Low,No,No,No,Yes,No
+46,Female,26.4,122,5.4,105,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+71,Male,24.6,139,6.3,89,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+42,Female,16.0,106,4.6,108,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+38,Female,29.1,145,5.9,94,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+23,Female,24.9,138,6.0,59,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+70,Male,16.0,155,6.4,116,Yes,No,No,Moderate,Prediabetes,Moderate,Yes,No,No,Yes,Yes
+65,Male,31.6,150,6.5,75,No,Yes,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+20,Male,34.9,146,5.6,101,Yes,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+45,Female,35.2,122,4.4,82,No,No,No,High,Prediabetes,Low,No,No,No,No,Yes
+48,Male,29.0,134,7.1,96,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+47,Female,27.3,162,8.4,73,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+75,Male,34.3,102,5.4,90,Yes,Yes,No,High,No Diabetes,High,No,No,No,Yes,Yes
+27,Male,36.3,103,4.0,79,No,No,Yes,High,No Diabetes,Low,No,No,No,No,No
+37,Male,33.2,131,5.1,103,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+29,Male,21.8,140,6.3,88,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+33,Male,28.1,96,6.0,94,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+75,Female,29.4,122,4.5,54,No,Yes,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+77,Male,17.0,122,5.4,81,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+20,Male,29.6,65,4.4,87,No,No,Yes,High,No Diabetes,Low,No,No,No,No,No
+57,Male,39.5,117,6.1,85,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+32,Male,30.5,119,5.2,94,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+30,Female,35.1,119,4.2,77,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+36,Male,28.0,175,7.2,83,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+30,Female,26.6,82,5.5,97,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+48,Male,29.1,96,4.9,52,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+80,Male,22.5,65,4.6,90,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+54,Female,21.7,108,4.8,78,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+63,Male,34.0,111,4.6,70,No,Yes,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+49,Male,34.5,107,6.0,86,No,No,No,High,Prediabetes,Low,No,No,No,No,Yes
+18,Male,21.5,164,6.8,98,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+23,Female,32.3,155,6.6,96,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+34,Female,26.5,128,6.8,80,No,Yes,No,Low,Type 2,Moderate,No,No,No,No,No
+33,Male,28.9,112,4.4,93,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+70,Male,29.5,161,5.9,93,Yes,No,No,Low,Prediabetes,High,No,No,No,Yes,Yes
+71,Male,32.5,124,5.7,81,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+71,Male,27.5,96,4.5,73,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+58,Female,34.8,65,4.9,74,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+53,Male,28.7,110,5.1,93,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+58,Female,30.4,151,5.4,81,No,Yes,No,Low,Type 2,Moderate,No,No,No,Yes,Yes
+43,Male,22.4,205,7.4,68,No,Yes,No,Moderate,Type 2,Moderate,No,No,No,No,No
+60,Male,38.9,127,5.8,60,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+68,Male,29.6,98,5.7,93,Yes,Yes,No,High,Prediabetes,High,No,No,No,Yes,Yes
+66,Male,30.9,84,5.0,75,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+56,Female,18.2,144,6.4,86,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+21,Female,22.5,65,4.5,98,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+63,Female,33.8,144,5.8,65,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+41,Male,28.6,154,5.6,81,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+64,Female,16.5,140,6.1,80,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+51,Male,32.7,117,5.1,87,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+73,Female,24.0,145,7.4,98,Yes,No,No,High,Type 2,Moderate,No,Yes,No,Yes,Yes
+39,Female,34.8,131,6.8,65,No,No,No,High,Type 2,Low,No,No,No,No,No
+76,Female,26.5,98,5.5,89,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+71,Female,28.1,190,7.3,95,Yes,Yes,No,Moderate,Type 2,High,No,Yes,No,Yes,Yes
+38,Female,33.5,113,5.2,80,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+48,Female,22.1,152,5.2,80,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+51,Male,21.5,65,4.1,87,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+66,Male,25.9,170,6.7,86,No,No,Yes,High,Type 2,Moderate,No,No,No,Yes,No
+61,Male,31.5,176,6.9,90,Yes,Yes,Yes,Moderate,Type 2,High,No,No,No,Yes,Yes
+71,Female,19.7,126,6.0,89,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+41,Male,17.8,145,6.8,69,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+49,Male,31.5,145,5.5,95,Yes,No,No,Low,Type 1,Moderate,No,No,No,No,Yes
+45,Male,23.7,103,4.5,97,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+75,Female,24.8,144,7.2,84,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+37,Male,16.8,97,5.6,63,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+54,Male,23.3,104,4.8,81,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+25,Female,27.0,164,6.4,85,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+71,Female,32.1,159,6.3,67,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+42,Male,22.8,100,5.0,77,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+39,Female,36.1,99,5.4,64,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+54,Female,23.2,102,7.1,90,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+49,Male,23.2,151,6.3,84,No,No,Yes,Low,Prediabetes,Low,No,No,No,Yes,No
+71,Female,35.5,90,5.3,61,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+51,Female,28.2,137,4.5,87,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+50,Female,24.0,151,5.8,81,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+24,Male,26.1,122,6.5,89,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+19,Female,34.4,160,6.7,77,No,No,Yes,High,Type 2,Low,No,No,No,Yes,No
+43,Male,35.1,114,4.0,72,No,No,No,Low,Prediabetes,Low,No,No,No,No,Yes
+80,Female,22.5,118,6.0,72,No,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,No
+75,Male,26.8,91,6.4,75,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+57,Male,27.5,161,4.8,82,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+57,Male,21.6,98,6.2,84,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+42,Male,26.7,137,4.0,80,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+29,Female,27.0,123,6.3,76,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+18,Male,33.3,88,4.7,77,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+39,Male,33.6,104,4.0,115,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+37,Male,25.2,173,7.0,72,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+30,Male,25.8,132,6.7,75,No,No,No,High,Type 2,Low,No,No,No,No,No
+34,Male,30.7,90,5.1,125,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+19,Female,23.8,136,6.3,87,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+56,Female,30.2,120,5.1,64,No,Yes,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+76,Female,26.5,246,6.8,93,Yes,No,No,Low,Type 2,High,No,No,No,Yes,Yes
+61,Female,21.7,135,6.4,70,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+46,Male,21.7,112,6.7,94,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+44,Male,35.0,175,7.6,79,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+37,Female,26.1,65,4.0,76,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+26,Female,36.0,128,4.4,103,Yes,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+55,Male,24.2,195,6.5,89,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+53,Male,28.6,121,4.2,95,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+18,Male,40.2,65,4.3,88,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+44,Male,21.2,111,5.6,76,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+35,Male,16.6,176,5.6,90,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+28,Male,34.1,138,6.5,98,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+62,Female,22.5,96,5.4,84,No,Yes,Yes,Low,No Diabetes,Moderate,No,No,No,Yes,No
+51,Male,26.9,101,4.6,105,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,Yes
+57,Female,23.8,105,5.0,93,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+62,Female,28.5,138,4.3,85,Yes,Yes,Yes,Low,Prediabetes,High,No,No,No,Yes,No
+79,Female,21.8,172,6.4,85,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+68,Female,26.0,162,6.4,84,No,No,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,No
+57,Female,29.5,141,6.1,66,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+73,Male,21.5,78,4.8,81,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+48,Male,23.1,79,4.8,85,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+80,Female,25.1,144,5.8,77,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+65,Male,19.1,78,4.8,86,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,Yes,No
+59,Female,24.7,117,6.2,82,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+74,Female,27.7,136,5.7,92,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+50,Male,24.8,85,4.9,91,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+63,Female,25.5,89,4.6,84,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+35,Male,26.9,122,5.0,64,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+78,Male,23.4,143,6.4,105,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+57,Female,30.8,162,6.0,80,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+67,Female,34.9,146,6.4,81,No,No,Yes,Low,Type 2,Moderate,No,No,No,No,Yes
+47,Male,24.4,128,5.7,78,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+72,Male,29.7,99,4.8,76,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+22,Male,25.7,88,4.5,102,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,Yes
+25,Female,29.0,107,4.8,100,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+49,Female,35.6,139,4.6,88,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+64,Male,29.8,137,6.2,81,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+68,Male,17.2,65,4.4,90,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,No
+45,Female,29.5,98,5.7,83,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+58,Male,33.8,167,6.1,80,Yes,No,No,Moderate,Type 2,High,No,No,No,Yes,Yes
+52,Male,25.8,128,7.2,86,No,No,No,Low,Type 2,Low,No,No,No,No,No
+78,Female,32.5,75,4.2,76,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+59,Female,23.2,207,6.7,85,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+44,Male,18.8,124,4.8,85,No,Yes,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+79,Male,27.8,138,4.5,90,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+24,Female,17.3,139,7.1,74,Yes,No,Yes,High,Type 2,Moderate,No,No,No,No,No
+80,Female,25.7,112,6.4,91,Yes,Yes,No,Moderate,Prediabetes,High,No,No,No,Yes,Yes
+27,Male,34.1,100,5.5,70,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+36,Female,16.5,199,6.5,75,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+69,Male,20.0,160,7.8,75,No,No,Yes,High,Type 2,Moderate,No,Yes,No,Yes,No
+64,Male,21.3,154,5.9,68,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+79,Male,26.7,145,5.8,95,Yes,Yes,No,Low,Prediabetes,High,No,No,No,Yes,Yes
+65,Female,25.0,90,5.9,69,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+58,Female,34.7,170,7.1,73,No,No,No,Low,Type 1,Moderate,No,No,No,No,Yes
+39,Female,32.2,95,6.7,98,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+18,Male,29.7,135,6.0,75,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+25,Female,27.8,68,4.0,80,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,No
+36,Female,29.2,65,4.0,69,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+20,Female,22.3,136,4.3,93,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+50,Female,31.7,97,4.7,93,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+66,Female,20.9,65,5.2,92,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+78,Male,31.6,144,6.5,89,No,Yes,No,High,Type 2,Moderate,No,No,No,Yes,Yes
+48,Male,33.5,199,7.2,83,Yes,Yes,No,Moderate,Type 2,High,No,No,No,No,Yes
+73,Female,28.2,174,5.9,75,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+80,Female,26.0,116,5.6,71,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+72,Female,29.2,125,6.4,99,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+47,Male,16.0,156,6.6,92,Yes,No,Yes,High,Type 1,Moderate,No,No,No,Yes,Yes
+38,Female,28.7,164,6.6,73,No,Yes,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+79,Male,26.4,113,4.7,83,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+33,Female,26.7,126,6.3,78,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+43,Female,30.9,136,4.0,67,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+22,Male,26.6,144,6.3,84,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+68,Male,20.7,120,7.5,77,No,No,Yes,Moderate,Prediabetes,Moderate,No,Yes,No,No,No
+58,Male,26.2,121,4.3,70,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+23,Male,27.4,173,6.5,63,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+31,Male,27.6,167,6.5,62,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+52,Male,27.9,142,5.6,77,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+52,Female,32.7,185,7.7,81,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,Yes
+68,Female,21.0,111,5.6,71,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+34,Female,28.0,182,7.0,90,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,No
+76,Female,34.1,144,6.6,81,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+46,Female,17.5,239,8.1,89,No,No,Yes,Moderate,Type 2,Moderate,No,Yes,No,Yes,No
+69,Female,28.0,83,7.2,80,No,No,Yes,Moderate,Prediabetes,Moderate,No,Yes,No,No,No
+33,Female,23.8,101,5.2,72,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+20,Male,25.0,140,6.1,83,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+21,Female,22.0,139,4.5,66,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+41,Male,26.1,193,6.7,89,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+78,Female,37.1,102,6.0,70,No,Yes,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+21,Male,20.0,157,5.2,94,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+41,Male,20.6,166,4.8,78,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+24,Female,19.8,150,6.2,96,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+76,Female,36.5,91,5.9,67,No,Yes,No,High,Prediabetes,Moderate,No,No,No,Yes,Yes
+60,Male,24.5,174,6.7,73,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+66,Male,26.9,168,6.3,87,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+62,Female,24.8,146,4.6,97,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+59,Male,21.8,132,6.1,104,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+66,Male,25.7,133,6.3,83,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+18,Female,40.5,122,4.1,106,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+72,Female,34.7,147,7.0,78,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+64,Female,22.3,126,6.2,96,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+64,Male,30.6,95,5.8,70,No,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+42,Male,22.4,88,5.2,87,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+68,Male,17.2,99,5.5,52,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+42,Male,32.6,133,6.2,67,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+21,Female,33.4,124,6.3,88,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+75,Female,32.8,133,4.3,65,Yes,Yes,No,High,Type 2,High,No,No,No,Yes,Yes
+32,Female,24.4,143,4.8,88,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+24,Female,26.1,103,4.5,94,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+57,Male,31.1,176,6.6,75,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+32,Male,29.2,116,5.7,69,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+72,Female,24.8,110,5.5,76,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,No
+45,Male,18.1,142,6.8,69,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+18,Male,27.6,65,5.2,81,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+77,Female,32.9,97,4.3,83,Yes,Yes,No,Moderate,No Diabetes,High,No,No,No,Yes,Yes
+50,Male,20.4,159,6.5,78,Yes,No,Yes,High,Type 2,Moderate,No,No,No,Yes,No
+34,Male,30.5,65,4.0,104,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+60,Male,28.8,164,6.3,73,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+51,Male,31.1,178,7.0,100,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+19,Female,31.8,112,4.0,68,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+65,Male,23.2,135,7.7,83,Yes,No,No,Low,Type 2,Moderate,No,Yes,No,Yes,No
+43,Female,18.1,164,6.9,97,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+62,Male,24.1,109,4.7,97,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+74,Female,31.9,155,7.8,77,Yes,Yes,Yes,Moderate,Type 2,High,No,Yes,No,Yes,Yes
+56,Female,24.0,102,4.8,89,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+60,Male,23.2,108,5.3,87,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+34,Female,17.0,97,4.6,75,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+32,Female,36.6,137,7.2,90,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,No
+44,Male,31.5,166,6.4,106,Yes,No,Yes,Moderate,Type 2,Moderate,Yes,No,No,Yes,Yes
+71,Female,31.2,119,5.6,88,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+51,Male,32.3,81,5.6,89,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,Yes
+39,Female,30.2,87,5.2,91,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+67,Female,25.7,139,5.8,63,Yes,No,No,High,Prediabetes,Moderate,No,No,No,Yes,No
+71,Male,26.1,190,7.9,88,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,No
+74,Female,24.6,139,7.9,69,No,No,Yes,Low,Type 2,Moderate,No,Yes,No,No,No
+36,Female,41.5,111,5.5,74,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+62,Male,30.1,152,6.3,110,Yes,Yes,No,Low,Type 2,High,Yes,No,No,Yes,Yes
+55,Male,24.4,117,5.5,79,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+46,Female,29.6,112,6.3,72,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+43,Male,21.4,91,4.3,97,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+25,Male,35.3,174,6.4,70,No,No,Yes,Moderate,Type 2,Moderate,No,No,Yes,Yes,No
+35,Male,23.4,65,4.0,76,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+52,Female,29.8,153,5.3,98,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+73,Male,32.9,109,4.8,83,No,Yes,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+72,Male,29.1,111,5.2,62,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+29,Male,27.5,184,8.3,89,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+60,Female,27.1,100,5.5,77,No,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+23,Male,26.7,101,4.3,102,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,No,Yes
+60,Male,23.8,120,4.9,74,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+39,Female,24.5,139,7.0,96,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+46,Male,35.1,110,6.1,105,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+63,Male,26.4,70,4.4,71,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+44,Female,22.7,95,4.6,79,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+68,Male,24.2,170,7.5,87,No,No,No,Moderate,Type 2,Moderate,No,Yes,No,No,No
+51,Female,33.1,128,4.8,71,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+80,Male,30.7,141,6.2,86,No,Yes,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+58,Male,30.1,116,7.2,79,No,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+36,Male,25.6,102,5.2,79,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+66,Female,30.2,184,6.3,83,No,Yes,No,High,Type 1,High,No,No,No,Yes,Yes
+43,Male,23.5,118,5.8,83,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+51,Female,25.6,109,4.8,84,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+26,Male,32.3,163,5.3,74,No,No,Yes,Low,Type 1,Moderate,No,No,No,Yes,No
+25,Male,31.8,100,5.6,75,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+54,Female,21.6,104,6.0,80,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+29,Female,22.3,125,5.3,81,No,No,Yes,High,Prediabetes,Low,No,No,No,No,No
+80,Female,27.6,125,5.3,76,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+71,Male,36.5,134,5.0,86,Yes,No,No,Low,Type 2,Moderate,No,No,No,Yes,Yes
+62,Female,16.5,198,7.1,58,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,No
+64,Female,28.5,137,5.4,73,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+55,Female,19.4,65,4.0,78,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+21,Female,23.5,136,7.3,71,No,Yes,No,Moderate,Type 2,Moderate,No,No,No,No,No
+42,Female,25.0,126,6.0,103,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+49,Female,24.7,127,6.1,82,No,No,Yes,Low,Prediabetes,Low,No,No,No,No,No
+75,Female,24.1,134,6.5,84,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+31,Male,27.0,124,6.2,76,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+49,Female,24.1,123,5.2,82,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+39,Male,19.0,146,6.3,66,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+26,Male,31.3,106,4.9,80,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+24,Male,31.1,92,5.2,70,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+41,Female,31.6,231,8.2,78,No,No,No,Low,Type 2,Moderate,No,Yes,No,No,Yes
+23,Female,18.5,100,4.7,50,Yes,No,Yes,Low,No Diabetes,Moderate,No,No,No,No,No
+22,Male,28.6,129,4.6,67,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+40,Male,30.7,73,4.5,101,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+30,Male,21.3,129,5.5,93,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+52,Female,27.1,92,4.0,99,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+19,Female,26.4,110,5.7,100,Yes,Yes,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+37,Female,37.1,162,7.2,91,Yes,No,No,High,Type 2,Moderate,No,No,Yes,No,Yes
+46,Female,37.6,142,8.0,76,No,No,No,Moderate,Type 2,Low,No,No,No,No,Yes
+78,Male,17.8,145,5.7,69,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+57,Female,40.7,65,4.0,97,Yes,Yes,No,High,No Diabetes,High,No,No,No,Yes,Yes
+73,Female,22.0,189,6.1,83,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+39,Male,32.4,83,4.8,114,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,No,Yes
+46,Male,32.3,178,6.9,77,No,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+44,Female,21.5,161,5.7,108,Yes,No,No,Low,Prediabetes,Moderate,Yes,No,No,No,Yes
+73,Female,29.7,145,5.9,80,No,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+78,Male,26.4,95,4.0,99,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+78,Male,30.0,130,6.4,104,Yes,Yes,No,Moderate,Type 2,High,No,No,No,Yes,Yes
+65,Male,28.3,109,4.6,69,No,Yes,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,No
+49,Male,33.6,126,5.6,76,No,No,No,High,Type 2,Low,No,No,No,No,Yes
+52,Male,27.4,116,4.2,69,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+79,Female,26.1,65,4.0,66,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+35,Female,33.0,164,6.2,91,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,Yes,Yes
+39,Male,30.2,122,5.5,79,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+74,Female,31.0,108,5.6,83,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,Yes,Yes
+42,Female,23.3,105,6.3,89,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+32,Female,21.3,138,6.5,58,No,No,Yes,Moderate,Type 2,Low,No,No,No,No,No
+53,Male,23.9,94,5.7,99,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+38,Female,23.6,65,5.4,77,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+74,Female,31.3,139,6.3,89,No,Yes,No,High,Type 2,Moderate,No,No,No,Yes,Yes
+75,Female,32.4,143,5.9,90,Yes,Yes,No,Low,Type 2,High,No,No,No,Yes,Yes
+37,Female,26.1,118,6.2,100,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+51,Male,34.9,85,5.5,81,No,No,No,Low,No Diabetes,Low,No,No,No,No,Yes
+79,Female,34.5,128,6.2,54,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+64,Male,28.3,74,4.0,83,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,No
+31,Female,22.5,89,4.1,85,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,No
+55,Male,35.7,99,4.8,69,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+57,Male,26.7,155,6.9,84,No,No,Yes,Low,Type 2,Moderate,No,No,No,Yes,No
+59,Male,27.7,112,5.3,77,No,Yes,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+19,Male,25.1,109,6.1,65,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+36,Female,22.1,193,8.1,91,Yes,No,No,High,Type 2,High,No,Yes,No,No,Yes
+71,Male,18.9,137,6.8,75,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+33,Male,30.5,137,6.8,77,No,No,No,Low,Type 2,Low,No,No,No,No,No
+36,Male,22.7,112,4.5,76,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+38,Male,43.8,104,5.5,98,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+29,Male,21.0,65,4.0,81,Yes,No,Yes,High,No Diabetes,Moderate,No,No,No,No,No
+27,Male,20.1,159,5.0,83,No,No,No,High,Prediabetes,Low,No,No,No,No,No
+39,Male,29.8,141,5.7,76,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+73,Male,35.4,119,6.5,88,No,Yes,No,Moderate,Type 1,Moderate,No,No,No,Yes,Yes
+18,Female,27.4,120,5.8,100,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,Yes
+35,Female,30.1,151,7.8,90,Yes,No,Yes,High,Type 2,Moderate,No,No,No,Yes,No
+21,Female,16.9,71,4.5,91,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,Yes
+53,Female,23.3,104,7.1,90,Yes,No,No,High,Prediabetes,Moderate,No,No,No,No,No
+33,Female,21.1,85,4.8,64,Yes,No,No,High,No Diabetes,Moderate,No,No,No,No,No
+67,Female,16.6,187,7.0,71,No,No,No,Low,Type 2,Moderate,No,No,No,No,No
+54,Female,27.6,156,5.2,79,No,No,Yes,Low,Prediabetes,Low,No,No,No,Yes,No
+67,Female,16.0,65,5.1,73,No,No,Yes,High,No Diabetes,Moderate,No,No,No,No,No
+57,Male,19.7,72,4.0,68,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+45,Male,24.0,120,4.9,58,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+72,Male,22.4,108,6.2,64,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+48,Female,29.2,79,5.5,79,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+77,Female,28.7,193,8.0,81,No,Yes,No,High,Type 2,High,No,Yes,No,Yes,No
+80,Male,31.9,136,5.5,72,No,No,Yes,High,Type 2,Moderate,No,No,No,No,Yes
+55,Female,31.1,142,5.9,83,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+60,Male,33.3,101,5.0,76,No,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+34,Female,27.0,150,6.8,96,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+69,Female,28.7,112,6.5,80,No,No,Yes,High,Prediabetes,Moderate,No,No,No,No,No
+60,Male,29.8,115,5.7,91,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,Yes,Yes
+74,Female,27.8,146,7.6,85,No,Yes,No,Moderate,Type 2,Moderate,No,Yes,No,Yes,No
+34,Female,24.8,68,5.0,64,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+67,Male,25.2,181,6.6,81,Yes,No,No,Moderate,Type 2,High,No,No,No,Yes,No
+47,Female,22.5,131,6.4,66,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+29,Male,29.3,170,7.9,81,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+28,Female,26.5,87,6.3,72,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+53,Female,23.4,93,5.8,87,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+38,Male,23.4,84,4.7,65,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+24,Female,20.3,134,5.6,82,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+44,Male,32.4,127,6.1,89,Yes,No,No,Low,Type 2,Moderate,No,No,No,No,Yes
+59,Male,27.4,109,6.6,94,Yes,No,No,Moderate,Prediabetes,Moderate,No,No,No,Yes,Yes
+38,Male,22.3,90,5.1,72,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+78,Female,31.4,81,5.0,82,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+67,Male,23.9,123,5.6,84,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+50,Male,19.3,109,5.0,102,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+76,Male,32.6,101,4.9,63,No,Yes,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+45,Female,24.0,179,6.9,70,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,No
+26,Male,24.8,122,6.9,118,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,No,Yes
+20,Female,27.2,169,6.4,78,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+77,Male,33.3,106,5.2,57,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,Yes,Yes
+78,Female,27.1,134,5.1,74,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+64,Male,20.4,123,6.1,50,No,No,No,Moderate,Prediabetes,Moderate,No,No,No,No,No
+24,Male,30.0,66,5.4,85,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+36,Female,24.3,175,8.0,93,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+20,Male,37.4,120,5.6,70,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+21,Male,27.0,151,6.6,76,No,No,No,High,Type 2,Low,No,No,No,No,No
+33,Female,16.0,99,4.9,94,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+54,Female,29.0,119,5.9,59,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+22,Male,37.7,95,5.2,65,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+80,Female,35.7,168,6.6,79,No,No,No,Moderate,Type 2,Moderate,No,No,Yes,No,Yes
+46,Female,37.1,136,5.9,72,No,No,No,Low,Type 2,Low,No,No,No,No,Yes
+34,Male,21.4,138,6.2,78,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+50,Female,32.0,173,6.4,66,No,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+67,Male,23.0,165,6.3,85,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,Yes,No
+37,Female,28.2,152,7.5,80,No,No,No,Low,Type 2,Low,No,No,No,No,No
+20,Male,20.0,75,6.6,89,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+21,Female,23.5,101,4.1,85,No,Yes,No,High,No Diabetes,Moderate,No,No,No,No,No
+71,Male,23.3,90,4.0,85,No,No,No,Low,No Diabetes,Moderate,No,No,No,No,No
+25,Male,31.9,150,5.4,63,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+58,Female,31.4,131,5.6,88,No,No,No,High,Type 2,Moderate,No,No,No,No,Yes
+42,Female,28.5,76,5.2,78,No,No,No,High,No Diabetes,Low,No,No,No,No,No
+66,Male,19.6,118,5.9,80,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+21,Male,25.3,73,4.6,96,Yes,No,Yes,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+74,Male,22.9,123,6.0,73,Yes,No,Yes,Low,Prediabetes,Moderate,No,No,No,Yes,No
+61,Female,31.8,67,4.0,100,Yes,No,No,High,No Diabetes,Moderate,No,No,No,Yes,Yes
+46,Male,33.5,144,5.8,101,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,Yes
+31,Male,32.8,138,5.9,92,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+79,Female,22.8,192,5.8,69,No,No,No,Low,Prediabetes,Moderate,No,No,No,No,No
+37,Female,16.0,155,5.3,54,No,No,No,Moderate,Prediabetes,Low,No,No,No,No,No
+48,Female,17.3,110,4.3,96,Yes,No,No,Low,Prediabetes,Moderate,No,No,No,No,Yes
+42,Male,34.8,154,6.8,83,No,No,No,Moderate,Type 2,Low,No,No,No,No,Yes
+32,Female,24.8,76,4.7,72,No,No,Yes,Moderate,No Diabetes,Low,No,No,No,No,No
+44,Female,22.9,91,5.3,97,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+27,Male,36.0,137,4.4,71,No,No,No,High,Type 2,Low,No,No,No,No,No
+18,Female,34.0,65,4.0,76,No,No,No,Low,No Diabetes,Low,No,No,No,No,No
+36,Male,27.1,124,6.1,89,No,No,No,Low,Prediabetes,Low,No,No,No,No,No
+25,Male,25.4,89,4.0,68,No,No,No,Moderate,No Diabetes,Low,No,No,No,No,No
+44,Male,26.3,129,6.6,81,Yes,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,No
+72,Male,28.2,87,4.0,96,Yes,Yes,No,Low,No Diabetes,High,No,No,No,Yes,Yes
+28,Male,35.8,140,6.6,85,No,No,No,Moderate,Type 2,Low,No,No,No,No,No
+18,Male,29.3,126,4.9,98,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,Yes
+24,Male,31.0,174,7.5,97,Yes,No,No,Moderate,Type 2,Moderate,No,No,No,No,Yes
+50,Female,33.4,125,8.1,82,No,No,Yes,Moderate,Type 2,Moderate,No,No,No,No,Yes
+35,Female,20.6,98,4.0,52,No,No,Yes,Low,No Diabetes,Low,No,No,No,No,No
+48,Male,31.2,116,5.9,68,No,No,No,Low,Prediabetes,Low,No,No,No,No,Yes
+19,Female,25.4,78,4.0,92,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,Yes
+38,Male,16.0,139,6.2,62,Yes,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+43,Male,16.0,146,5.9,78,No,No,Yes,Moderate,Prediabetes,Low,No,No,No,No,No
+45,Male,21.4,211,7.6,86,No,No,No,High,Type 2,Moderate,No,No,No,No,No
+52,Female,29.9,103,4.4,101,Yes,No,No,Low,No Diabetes,Moderate,No,No,No,No,Yes
+67,Female,27.6,116,6.0,75,No,No,Yes,Moderate,Prediabetes,Moderate,No,No,No,No,No
+47,Female,28.0,105,4.0,74,Yes,No,No,Moderate,No Diabetes,Moderate,No,No,No,No,No
+70,Male,37.7,132,6.7,81,No,Yes,No,Low,Type 2,Moderate,No,No,No,Yes,Yes
